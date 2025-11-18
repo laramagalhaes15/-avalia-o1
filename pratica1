@@ -1,0 +1,13 @@
+Import java.util.Scanner;
+public class Pratical
+public static void main(String[] args) {
+// Instancia da class Scancer
+Scanner input new Scanner(System.in);
+// Entradas CO que recebo de usuário)
+System.out.print("Informe a altura de un andar: ");
+Double alturaAnder input.nextDouble();
+System.out.print("Informe a quantidade de andares:
+Integer quan Andares input.nextInt();
+Processamento ( que vemos gerar)
+Double alturaTotal alturaAndar quantAndares;
+//Sasdas (Resultados na tels)
